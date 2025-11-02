@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina - Your Mental Wellness Companion (Local Demo)</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpg" href="luminaLogo.png">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+    <div id="landingPage">
+        <section
+            class="relative flex items-center justify-center min-h-screen landing-hero-background text-white landing-hero landing-font">
+            <div class="absolute inset-0 landing-hero-overlay"></div>
+            <div class="relative z-10 text-center p-8">
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-4 leading-tight">
+                    Welcome to <span
+                        class="bg-gradient-to-r from-blue-400 via-purple-400 to-indigo-500 text-transparent bg-clip-text">Lumina</span>
+                </h1>
+                <p class="text-lg md:text-xl mb-10 text-gray-200 max-w-2xl mx-auto hero-subtitle">
+                    Your calm space for mental wellness. Chat, reflect, and grow with your AI companion.
+                </p>
+                <div class="space-x-4">
+                    <button id="landingSignInBtn"
+                        class="landing-hero-btn inline-block bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-semibold py-3 px-8 rounded-lg shadow-lg text-lg">
+                        Sign In
+                    </button>
+                    <button id="landingSignUpBtn"
+                        class="landing-hero-btn inline-block bg-white text-indigo-600 font-semibold py-3 px-8 rounded-lg shadow-lg hover:bg-gray-100 text-lg">
+                        Sign Up
+                    </button>
+                </div>
+                <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+                    <a href="#landingDetails">
+                        <svg class="w-8 h-8 text-white opacity-70 hover:opacity-100 transition-opacity" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="landingDetails" class="py-20 bg-white details-section landing-font">
+            <div class="container mx-auto px-6 lg:px-20 text-center">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">Discover Your Calm Space</h2>
+                <p class="text-lg text-gray-600 mb-16 max-w-3xl mx-auto">
+                    Lumina offers a suite of tools designed to support your mental well-being journey. Explore features
+                    built with care, just for you.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 features-grid">
+                    <div
+                        class="landing-feature-card bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-xl shadow-md border border-gray-200">
+                        <div class="text-5xl mb-5">🤖</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">AI Companion</h3>
+                        <p class="text-gray-700 leading-relaxed"> Chat anytime with Lumina, your supportive AI friend.
+                            Available 24/7 for guidance, listening, or simply being there. </p>
+                    </div>
+                    <div
+                        class="landing-feature-card bg-gradient-to-br from-purple-50 to-violet-100 p-8 rounded-xl shadow-md border border-gray-200">
+                        <div class="text-5xl mb-5">📔</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Daily Diary</h3>
+                        <p class="text-gray-700 leading-relaxed"> Reflect on your day with our calendar-integrated
+                            diary. Track thoughts and feelings over time in a private, secure space. </p>
+                    </div>
+                    <div
+                        class="landing-feature-card bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-xl shadow-md border border-gray-200">
+                        <div class="text-5xl mb-5">😊</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Mood Tracking</h3>
+                        <p class="text-gray-700 leading-relaxed"> Easily log your daily moods and notes. Understand your
+                            emotional patterns and gain insights into your well-being. </p>
+                    </div>
+                    <div
+                        class="landing-feature-card bg-gradient-to-br from-sky-50 to-cyan-100 p-8 rounded-xl shadow-md border border-gray-200">
+                        <div class="text-5xl mb-5">🧘</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Guided Breathing</h3>
+                        <p class="text-gray-700 leading-relaxed"> Find calm in moments of stress with simple, guided
+                            breathing exercises. Center yourself anytime, anywhere. </p>
+                    </div>
+                    <div
+                        class="landing-feature-card bg-gradient-to-br from-pink-50 to-rose-100 p-8 rounded-xl shadow-md border border-gray-200">
+                        <div class="text-5xl mb-5">🎵</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Calm Music</h3>
+                        <p class="text-gray-700 leading-relaxed"> Relax with generated ambient sounds like rain, ocean
+                            waves, or gentle tones, designed to soothe your mind. </p>
+                    </div>
+                    <div
+                        class="landing-feature-card bg-gradient-to-br from-gray-50 to-slate-100 p-8 rounded-xl shadow-md border border-gray-200">
+                        <div class="text-5xl mb-5">🔒</div>
+                        <h3 class="text-2xl font-semibold text-gray-900 mb-3">Secure & Private</h3>
+                        <p class="text-gray-700 leading-relaxed"> Your thoughts and data are yours alone. Lumina is
+                            designed with your privacy and security as a top priority (using local browser storage in
+                            this demo). </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-gray-800 text-gray-400 py-8 landing-font">
+            <div class="container mx-auto px-6 text-center">
+                <p>&copy; 2025 Lumina. All rights reserved.</p>
+                <p class="text-sm mt-2">Your mental wellness journey starts here.</p>
+            </div>
+        </footer>
+    </div>
+
+    <div id="loginScreen" class="login-signup-screen">
+        <div class="login-signup-card">
+            <h1>🌟 Lumina</h1>
+            <p>Your Mental Wellness Companion</p>
+
+            <div id="loginErrorBox" class="message-box error-message"></div>
+            <div id="loginSuccessBox" class="message-box success-message"></div>
+
+            <form id="loginForm">
+                <div class="form-group"> <label for="loginEmail">Email</label> <input type="email" id="loginEmail"
+                        placeholder="your@email.com" required> </div>
+                <div class="form-group"> <label for="loginPassword">Password</label> <input type="password"
+                        id="loginPassword" placeholder="••••••••" required> </div>
+                <button type="submit" class="btn btn-primary">Sign In</button>
+                <div class="auth-toggle-link"> Don't have an account? <a id="showSignupLink">Sign Up</a> </div>
+            </form>
+
+            <form id="signupForm" class="hidden">
+                <div class="form-group"> <label for="signupName">Name <span>*</span></label> <input type="text"
+                        id="signupName" placeholder="Your Name" required> </div>
+                <div class="form-group"> <label for="signupAge">Age <span>*</span></label> <input type="number"
+                        id="signupAge" placeholder="Your Age" required> </div>
+                <div class="form-group"> <label for="signupGender">Gender (Optional)</label> <select id="signupGender">
+                        <option value="">Select...</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Non-binary">Non-binary</option>
+                        <option value="Prefer not to say">Prefer not to say</option>
+                        <option value="Other">Other</option>
+                    </select> </div>
+                <div class="form-group"> <label for="signupEmail">Email <span>*</span></label> <input type="email"
+                        id="signupEmail" placeholder="your@email.com" required> </div>
+                <div class="form-group"> <label for="signupPassword">Password (min. 6 chars) <span>*</span></label>
+                    <input type="password" id="signupPassword" placeholder="••••••••" minlength="6" required>
+                </div>
+                <div class="form-group"> <label for="signupPasswordConfirm">Confirm Password <span>*</span></label>
+                    <input type="password" id="signupPasswordConfirm" placeholder="••••••••" minlength="6" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Create Account</button>
+                <div class="auth-toggle-link"> Already have an account? <a id="showLoginLink">Sign In</a> </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="app-wrapper app-background" id="mainApp">
+        <div class="header-waves">
+            <div class="wave"></div>
+            <div class="wave"></div>
+            <div class="wave"></div>
+        </div>
+        <button id="profileIconButton" class="profile-icon-btn" title="Edit Profile">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+        </button>
+
+
+        <div class="sidebar">
+            <div class="logo">LUMINA</div>
+            <a href="#" class="menu-button active" data-page="chat"> 💬 <span class="menu-label">Chat</span> </a>
+            <a href="#" class="menu-button" data-page="journal"> 📔 <span class="menu-label">Diary</span> </a>
+            <a href="#" class="menu-button" data-page="mood"> 😊 <span class="menu-label">Mood</span> </a>
+            <a href="#" class="menu-button" data-page="breathing"> 🧘 <span class="menu-label">Breathe</span> </a>
+            <a href="#" class="menu-button" data-page="music"> 🎵 <span class="menu-label">Music</span> </a>
+            <a href="#" class="menu-button" id="logoutBtn" title="Logout"> <span class="menu-label">Logout</span> <svg
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                    <polyline points="16 17 21 12 16 7"></polyline>
+                    <line x1="21" y1="12" x2="9" y2="12"></line>
+                </svg> </a>
+        </div>
+
+        <div class="page-content">
+
+            <div id="chatPage" class="page active">
+                <div class="app-page-header">
+                    <h1>Welcome, <span id="welcomeNameDisplay">User</span></h1>
+                    <p class="app-page-subtitle">Your personal mental wellness companion. Chat with our AI...</p>
+                </div>
+                <div class="chat-box">
+                    <div class="chat-header"> <span>💭 Chat with Lumina AI</span> <button id="toggleAiModeBtn"
+                            title="Switch to Deep Talking Mode">🧠 Deep</button> </div>
+                    <div class="chat-messages-area" id="chatMessagesArea"> </div>
+                    <div id="aiSuggestionsArea"> </div>
+                    <div class="chat-input-area"> <input type="text" class="chat-input" id="chatInput"
+                            placeholder="Share your thoughts..." /> <button class="send-button"
+                            id="sendChatBtn">Send</button> </div>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3 class="feature-title">AI Support</h3>
+                        <p class="feature-desc">Get 24/7 emotional support and guidance from our compassionate AI
+                            companion.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3 class="feature-title">Mood Tracking</h3>
+                        <p class="feature-desc">Monitor your emotional patterns and understand your mental health
+                            journey.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✍️</div>
+                        <h3 class="feature-title">Daily Journal</h3>
+                        <p class="feature-desc">Express your thoughts and feelings in a private, secure journaling
+                            space.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="journalPage" class="page">
+                <div class="app-page-header">
+                    <h1 class="app-page-title">Your Diary</h1>
+                    <p class="app-page-subtitle">Select a date to read or write an entry. Your most recent entries are
+                        shown below.</p>
+                </div>
+                <div class="journal-layout">
+                    <div class="journal-calendar-box">
+                        <div id="calendarBox"></div>
+                    </div>
+                    <div class="journal-editor-box">
+                        <h3 id="entryTitleDisplay">Entry for Today</h3>
+                        <form id="journalForm"> <textarea class="journal-textarea" id="journalText"
+                                placeholder="What's on your mind..."></textarea> <button type="submit"
+                                class="journal-button" id="journalSubmitBtn">Save Entry</button> </form>
+                    </div>
+                    <div class="journal-recent-entries">
+                        <h3 class="journal-recent-entries-title">Your 10 Most Recent Entries</h3>
+                        <div id="recentEntriesList"> </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="moodPage" class="page">
+                <div class="app-page-header">
+                    <h1 class="app-page-title">Mood Tracker</h1>
+                    <p class="app-page-subtitle">How are you feeling right now? Log your mood to track your emotional
+                        journey.</p>
+                </div>
+                <div class="mood-page-layout">
+                    <div class="mood-selector-box">
+                        <div class="mood-title">How are you feeling?</div>
+                        <div class="mood-options-area" id="moodSelectionArea">
+                            <div class="mood-option" data-mood='{"emoji": "😄", "label": "Amazing"}'> 😄 <div
+                                    class="mood-label">Amazing</div>
+                            </div>
+                            <div class="mood-option" data-mood='{"emoji": "😊", "label": "Good"}'> 😊 <div
+                                    class="mood-label">Good</div>
+                            </div>
+                            <div class="mood-option" data-mood='{"emoji": "😐", "label": "Okay"}'> 😐 <div
+                                    class="mood-label">Okay</div>
+                            </div>
+                            <div class="mood-option" data-mood='{"emoji": "😔", "label": "Low"}'> 😔 <div
+                                    class="mood-label">Low</div>
+                            </div>
+                            <div class="mood-option" data-mood='{"emoji": "😢", "label": "Sad"}'> 😢 <div
+                                    class="mood-label">Sad</div>
+                            </div>
+                        </div> <input type="text" class="mood-note-input" id="moodNote"
+                            placeholder="Add a note (e.g., 'Tired after work')" /> <button class="journal-button"
+                            id="saveMoodBtn">✨ Save Mood</button>
+                    </div>
+                    <div class="mood-history-box">
+                        <div class="mood-history-title">Your 10 Most Recent Moods</div>
+                        <div id="recentMoodsList"> </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="breathingPage" class="page">
+                <div class="app-page-header">
+                    <h1 class="app-page-title">Breathing Exercise</h1>
+                    <p class="app-page-subtitle">Center yourself with a simple breathing exercise. Press Start to begin.
+                    </p>
+                </div>
+                <div class="breathing-card">
+                    <div class="breathing-circle" id="breathingCircle">Breathe</div>
+                    <div class="breathing-instruction" id="breathingInstruction">Press Start</div>
+                    <div class="breathing-controls"> <button class="journal-button"
+                            id="startBreathingBtn">Start</button> <button class="journal-button" id="stopBreathingBtn"
+                            style="display:none;">Stop</button> </div>
+                </div>
+            </div>
+
+            <div id="musicPage" class="page">
+                <div class="app-page-header">
+                    <h1 class="app-page-title">Calm Music</h1>
+                    <p class="app-page-subtitle" style="color: #64748b;">Relax and unwind with some calming background
+                        sounds.</p>
+                </div>
+                <div class="music-card">
+                    <p>Select a sound to play</p>
+                    <div class="music-playlist" id="playlist">
+                        <div class="music-track" data-track="rain">
+                            <div class="track-info">
+                                <div class="play-icon">🌧️</div>
+                                <div>
+                                    <div class="track-title">Gentle Rain</div>
+                                    <div class="track-duration">White noise</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="music-track" data-track="ocean">
+                            <div class="track-info">
+                                <div class="play-icon">🌊</div>
+                                <div>
+                                    <div class="track-title">Ocean Waves</div>
+                                    <div class="track-duration">Brown noise</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="music-track" data-track="forest">
+                            <div class="track-info">
+                                <div class="play-icon">🌲</div>
+                                <div>
+                                    <div class="track-title">Forest Wind</div>
+                                    <div class="track-duration">Pink noise</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="music-track" data-track="meditation">
+                            <div class="track-info">
+                                <div class="play-icon">🧘</div>
+                                <div>
+                                    <div class="track-title">Meditation Tone</div>
+                                    <div class="track-duration">Sine wave</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="player-controls"> <button class="control-btn" id="prevTrack">⏮️</button> <button
+                            class="control-btn play-pause" id="playPause">▶️</button> <button class="control-btn"
+                            id="nextTrack">⏭️</button> </div>
+                    <div class="volume-control"> <span>🔈</span> <input type="range" class="volume-slider"
+                            id="volumeSlider" min="0" max="100" value="70"> <span>🔊</span> </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="profileModal" class="modal-background">
+        <div class="modal-box">
+            <h3>Your AI Assistant Profile</h3>
+            <p>This information helps the AI provide more personal and relevant responses.</p>
+            <form id="aiProfileForm">
+                <div class="form-group"> <label>Name <span>*</span></label> <input type="text" id="aiProfileName"
+                        required> </div>
+                <div class="form-group"> <label>Age <span>*</span></label> <input type="number" id="aiProfileAge"
+                        required> </div>
+                <div class="form-group"> <label>Gender (Optional)</label> <select id="aiProfileGender">
+                        <option value="">Select...</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Non-binary">Non-binary</option>
+                        <option value="Prefer not to say">Prefer not to say</option>
+                        <option value="Other">Other</option>
+                    </select> </div>
+                <div class="form-group"> <label>Religion/Beliefs (Optional)</label> <input type="text"
+                        id="aiProfileReligion" placeholder="e.g., Buddhist, Spiritual, None"> </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Save Profile</button>
+                <button type="button" id="closeProfileModalBtn" class="btn"
+                    style="width: 100%; margin-top: 10px; background: #e2e8f0; color: #475569; box-shadow: none;">Cancel</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="exerciseModal" class="modal-background">
+        <div class="modal-box">
+            <h3 id="aiExerciseTitle">Exercise</h3>
+            <div id="aiExerciseContent"></div>
+            <button id="aiExerciseClose" class="btn btn-primary" style="width: 100%;">Done</button>
+        </div>
+    </div>
+
+    <div id="globalAppMessage" class="message-box" style="display: none;"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <script type="module">
+        // --- App Configuration ---
+        const appId = 'lumina-app-local';
+        let AI_API_KEY = 'AIzaSyAYGCQp4hyVGQ8b8KMpdlmDgsJWKUQzdCU'; // This is a demo key
+        const MODEL_NAME = "gemini-2.5-flash-preview-09-2025"; // Using a demo model name
+
+        // --- Global State & Variables ---
+        // This object holds information we need to remember, like who the user is.
+        const appState = {
+            currentUser: null,
+            userId: null,
+            selectedMood: null,
+            breathingInterval: null,
+            selectedJournalDate: new Date()
+        };
+
+        // Declare variables for all our HTML elements. We will find them in the init() function.
+        let landingPage, loginScreen, mainApp, loginForm, signupForm, logoutBtn,
+            loginErrorBox, loginSuccessBox, globalAppMessage, showSignupLink, showLoginLink,
+            sidebarMenuButtons, appPages, welcomeNameDisplay, breathingCircle, breathingInstruction,
+            startBreathingBtn, stopBreathingBtn, moodSelectionArea, saveMoodBtn, recentMoodsList,
+            moodNote, journalForm, journalText, recentEntriesList, calendarBox,
+            entryTitleDisplay, journalSubmitBtn, playlist, playPauseBtn, prevTrackBtn,
+            nextTrackBtn, volumeSlider, sendChatBtn, chatInput, chatMessagesArea,
+            aiSuggestionsArea, toggleAiModeBtn, profileModal, aiProfileForm, aiProfileNameInput,
+            aiProfileAgeInput, aiProfileGenderInput, aiProfileReligionInput, closeProfileModalBtn,
+            exerciseModal, aiExerciseTitle, aiExerciseContent, aiExerciseClose,
+            signupNameInput, signupAgeInput, signupGenderInput, signupEmailInput,
+            signupPasswordInput, signupPasswordConfirmInput, landingSignInBtn, landingSignUpBtn, profileIconButton;
+
+        // === Utility Functions ===
+        // These are small helper functions we use in many places.
+
+        /** Shows a message for a few seconds. */
+        function showMessage(element, message, type = 'success', duration = 3000) {
+            if (!element) { console.warn("Cannot show message on a missing element"); return; }
+            element.textContent = message;
+            element.className = `message-box ${type}-message`;
+            element.style.display = 'block';
+            if (element.id === 'globalAppMessage') {
+                element.style.top = '20px';
+            }
+            setTimeout(() => {
+                if (element) element.style.display = 'none';
+            }, duration);
+        }
+
+        /** Cleans text to prevent HTML injection. */
+        function sanitizeText(str) {
+            if (!str) return "";
+            const temp = document.createElement('div');
+            temp.textContent = str;
+            return temp.innerHTML;
+        }
+
+        /** Formats a Date object as "YYYY-MM-DD" for saving. */
+        function getFormattedDateString(date) {
+            const year = date.getFullYear();
+            const month = (date.getMonth() + 1).toString().padStart(2, '0');
+            const day = date.getDate().toString().padStart(2, '0');
+            return `${year}-${month}-${day}`;
+        }
+
+        /** Formats a timestamp string for display (e.g., "10/29/2025, 10:30 AM"). */
+        function formatTimestampForDisplay(isoString) {
+            if (!isoString) return "Just now";
+            try {
+                return new Date(isoString).toLocaleString(undefined, {
+                    year: 'numeric', month: 'numeric', day: 'numeric',
+                    hour: 'numeric', minute: '2-digit'
+                });
+            } catch (e) {
+                return "Invalid date";
+            }
+        }
+
+        // --- Local Data Storage (sessionStorage) ---
+        // We use sessionStorage to save data only while the browser tab is open.
+        const storageKeys = {
+            user: `${appId}_user`,
+            moods: `${appId}_moods`,
+            journal: `${appId}_journal`,
+            chatHistory: `${appId}_chatHistory`,
+            aiProfile: `${appId}_aiProfile`
+        };
+
+        /** Saves data to sessionStorage. */
+        function saveData(key, data) {
+            try {
+                sessionStorage.setItem(key, JSON.stringify(data));
+            } catch (e) {
+                console.error("Error saving data:", e);
+                showMessage(globalAppMessage, "Error saving data.", 'error');
+            }
+        }
+
+        /** Loads data from sessionStorage. */
+        function loadData(key, defaultValue = null) {
+            try {
+                const d = sessionStorage.getItem(key);
+                return d ? JSON.parse(d) : defaultValue;
+            } catch (e) {
+                console.error("Error loading data:", e);
+                return defaultValue;
+            }
+        }
+
+        // === Authentication & App State Flow ===
+        // These functions control logging in, signing up, and switching screens.
+
+        /** Checks if the user is already logged in when the page loads. */
+        function checkIfUserIsLoggedIn() {
+            console.log("Checking login status...");
+            const storedUser = loadData(storageKeys.user);
+
+            if (storedUser && storedUser.userId) {
+                // User IS logged in
+                console.log("User is logged in:", storedUser);
+                appState.currentUser = storedUser;
+                appState.userId = storedUser.userId;
+
+                // Copy user details to AI profile if it's empty
+                let profile = loadData(storageKeys.aiProfile, {});
+                if (!profile.name && storedUser.name) profile.name = storedUser.name;
+                if (!profile.age && storedUser.age) profile.age = storedUser.age;
+                if (!profile.gender && storedUser.gender) profile.gender = storedUser.gender;
+                saveData(storageKeys.aiProfile, profile);
+
+                showAppScreen(); // Show the main app
+                loadAllAppData(); // Load all the user's data (moods, journal, etc.)
+            } else {
+                // User is NOT logged in
+                console.log("No user found, showing landing page.");
+                showLandingPage(); // Show the landing page
+            }
+        }
+
+        /** Called when the login form is submitted. */
+        function onLoginSubmit(email, password) {
+            if (!email || !password || password.length < 6) {
+                showMessage(loginErrorBox, 'Invalid email or password (min 6 chars).', 'error');
+                return;
+            }
+            console.log("Simulating login for:", email);
+            // This is a demo, so we just create a user object
+            const simulatedUser = { email: email, userId: `local_${Date.now()}_${email}`, name: null, age: null, gender: null };
+            saveData(storageKeys.user, simulatedUser); // "Log in" the user
+            showMessage(loginSuccessBox, 'Logged in successfully!', 'success');
+            checkIfUserIsLoggedIn(); // This will now show the app screen
+        }
+
+        /** Called when the signup form is submitted. */
+        function onSignupSubmit(name, age, gender, email, password) {
+            if (!name || !age) {
+                showMessage(loginErrorBox, 'Name and Age are required.', 'error');
+                return;
+            }
+            if (!email || !password || password.length < 6) {
+                showMessage(loginErrorBox, 'Valid Email & Password (min 6 chars) required.', 'error');
+                return;
+            }
+            console.log("Simulating signup for:", email);
+            // This is a demo, so we create a user and save it
+            const simulatedUser = { email: email, userId: `local_${Date.now()}_${email}`, name: name, age: age, gender: gender };
+            saveData(storageKeys.user, simulatedUser); // "Log in" the new user
+
+            // Also save their info to the AI profile
+            const aiProfileData = { name: name, age: age, gender: gender, religion: '' };
+            saveData(storageKeys.aiProfile, aiProfileData);
+
+            showMessage(loginSuccessBox, 'Account created! Logging in...', 'success');
+            checkIfUserIsLoggedIn(); // This will now show the app screen
+        }
+
+        /** Called when the logout button is clicked. */
+        function onLogoutClick() {
+            console.log("Logging out.");
+            // Clear all data from sessionStorage
+            Object.values(storageKeys).forEach(key => sessionStorage.removeItem(key));
+            appState.currentUser = null; appState.userId = null;
+
+            // Reset AI state
+            aiState.chatHistory = []; aiState.userProfile = {}; aiState.isProfileComplete = false;
+
+            // Stop music if it's playing
+            if (musicPlayer && typeof musicPlayer.stop === 'function') {
+                musicPlayer.stop();
+            }
+            checkIfUserIsLoggedIn(); // This will now show the landing page
+        }
+
+        // --- UI State Management (Screen Switching) ---
+
+        function showLandingPage() {
+            console.log("Showing Landing Page");
+            if (landingPage) landingPage.style.display = 'block';
+            if (loginScreen) loginScreen.style.display = 'none';
+            if (mainApp) mainApp.style.display = 'none';
+        }
+
+        function showAuthScreen(showSignupFirst = false) {
+            console.log("Showing Auth Screen");
+            if (landingPage) landingPage.style.display = 'none';
+            if (loginScreen) loginScreen.style.display = 'flex'; // Use flex for centering
+            if (mainApp) mainApp.style.display = 'none';
+
+            // Show login or signup form
+            if (loginForm && signupForm) {
+                loginForm.classList.toggle('hidden', showSignupFirst);
+                signupForm.classList.toggle('hidden', !showSignupFirst);
+            }
+        }
+
+        function showAppScreen() {
+            console.log("Showing App Screen");
+            if (landingPage) landingPage.style.display = 'none';
+            if (loginScreen) loginScreen.style.display = 'none';
+            if (mainApp) mainApp.style.display = 'block';
+
+            // Update the welcome name
+            const profile = loadData(storageKeys.aiProfile, {});
+            if (welcomeNameDisplay) welcomeNameDisplay.textContent = profile.name || appState.currentUser?.email?.split('@')[0] || 'User';
+        }
+
+        // === Data Loading & Display ===
+
+        /** Loads all moods, journal entries, and chat history from storage. */
+        function loadAllAppData() {
+            console.log("Loading all user data from storage...");
+            if (!appState.userId) return;
+
+            // Load AI Profile
+            const profile = loadData(storageKeys.aiProfile, {});
+            aiState.userProfile = profile;
+            aiState.isProfileComplete = !!(profile.name && profile.age);
+            if (welcomeNameDisplay) welcomeNameDisplay.textContent = profile.name || appState.currentUser?.email?.split('@')[0] || 'User';
+            updateAIChatUI(); // Enable/disable chat based on profile
+
+            // Load Moods
+            const moods = loadData(storageKeys.moods, []);
+            aiState.latestMoodEntry = moods.length > 0 ? moods[0] : null; // Save latest mood for AI
+            displayMoodHistory(moods.slice(0, 10)); // Show 10 most recent
+
+            // Load Journal Entries
+            const journal = loadData(storageKeys.journal, {});
+            const sortedEntries = Object.entries(journal)
+                .map(([date, entry]) => ({ ...entry, dateString: date }))
+                .sort((a, b) => new Date(b.timestampISO) - new Date(a.timestampISO)); // Sort by date
+            aiState.recentJournalEntries = sortedEntries.slice(0, 3); // Save 3 most recent for AI
+            displayJournalEntries(sortedEntries.slice(0, 10)); // Show 10 most recent
+
+            // Init Calendar & Load Today's Journal
+            setupCalendar(); // Make sure calendar is initialized
+            showJournalEntryForDate(appState.selectedJournalDate); // Load today's entry
+
+            // Load AI Chat History
+            loadAIChatHistory();
+        }
+
+        /** Displays mood entries in the list. */
+        function displayMoodHistory(moods) {
+            if (!recentMoodsList) return;
+            if (!moods || moods.length === 0) {
+                recentMoodsList.innerHTML = `<div class="empty-state"><div class="empty-state-icon">📊</div><div class="empty-state-text">No mood entries yet.</div></div>`;
+                return;
+            }
+            recentMoodsList.innerHTML = moods.map(entry => `
+                <div class="mood-entry">
+                    <div class="mood-entry-emoji">${sanitizeText(entry.emoji)}</div>
+                    <div class="mood-entry-info">
+                        <div class="mood-entry-date">${formatTimestampForDisplay(entry.timestampISO)}</div>
+                        <div class="mood-entry-note">${sanitizeText(entry.note || '...')}</div>
+                    </div>
+                </div>`).join('');
+        }
+
+        /** Displays journal entries in the list. */
+        function displayJournalEntries(entries) {
+            if (!recentEntriesList) return;
+            if (!entries || entries.length === 0) {
+                recentEntriesList.innerHTML = `<div class="empty-state"><div class="empty-state-icon">📖</div><div class="empty-state-text">No journal entries yet.</div></div>`;
+                return;
+            }
+            recentEntriesList.innerHTML = entries.map(entry => `
+                <div class="journal-entry">
+                    <div class="journal-date">${formatTimestampForDisplay(entry.timestampISO)}</div>
+                    <div class="journal-text">${sanitizeText(entry.text)}</div>
+                </div>`).join('');
+        }
+
+        // === Page Navigation ===
+
+        /** Shows the correct page content when a sidebar button is clicked. */
+        function navigateToPage(pageName) {
+            console.log("Showing page:", pageName);
+            if (!appPages || !sidebarMenuButtons) return;
+
+            // Hide all pages
+            appPages.forEach(page => page.classList.remove('active'));
+            // Deactivate all menu buttons
+            sidebarMenuButtons.forEach(item => item.classList.remove('active'));
+
+            // Show the clicked page
+            const pageElement = document.getElementById(pageName + 'Page');
+            if (pageElement) pageElement.classList.add('active');
+
+            // Highlight the clicked menu button
+            const menuItem = document.querySelector(`.menu-button[data-page="${pageName}"]`);
+            if (menuItem) menuItem.classList.add('active');
+
+            // Special actions when switching to a page
+            if (pageName === 'journal') {
+                showJournalEntryForDate(appState.selectedJournalDate); // Reload current date
+            } else if (pageName === 'mood') {
+                // Reload mood history
+                const moods = loadData(storageKeys.moods, []);
+                displayMoodHistory(moods.slice(0, 10));
+            }
+        }
+
+        // === Mood Tracker ===
+
+        /** Called when the "Save Mood" button is clicked. */
+        function onSaveMood() {
+            if (!appState.selectedMood) {
+                showMessage(globalAppMessage, 'Please select a mood first', 'error');
+                return;
+            }
+            console.log("Saving mood:", appState.selectedMood);
+            const moodEntry = {
+                ...appState.selectedMood,
+                note: moodNote.value.trim(),
+                timestampISO: new Date().toISOString()
+            };
+
+            const moods = loadData(storageKeys.moods, []);
+            moods.unshift(moodEntry); // Add new mood to the top
+            saveData(storageKeys.moods, moods.slice(0, 50)); // Save max 50 moods
+
+            showMessage(globalAppMessage, 'Mood saved!', 'success');
+
+            // Reset the form
+            appState.selectedMood = null;
+            moodNote.value = '';
+            if (moodSelectionArea) moodSelectionArea.querySelectorAll('.mood-option').forEach(o => o.classList.remove('selected'));
+
+            aiState.latestMoodEntry = moodEntry; // Update AI state
+            displayMoodHistory(moods.slice(0, 10)); // Refresh the list
+        }
+
+        // === Journal ===
+
+        /** Initializes the Flatpickr calendar. */
+        function setupCalendar() {
+            console.log("Initializing journal calendar");
+            if (!calendarBox) return;
+            if (calendarBox._flatpickr) {
+                calendarBox._flatpickr.destroy(); // Reset if it already exists
+            }
+            flatpickr(calendarBox, {
+                inline: true, // Show the calendar inline
+                defaultDate: appState.selectedJournalDate,
+                onChange: function (selectedDates, dateStr, instance) {
+                    if (selectedDates.length > 0) {
+                        appState.selectedJournalDate = selectedDates[0];
+                        showJournalEntryForDate(selectedDates[0]); // Load entry for selected date
+                    }
+                },
+            });
+        }
+
+        /** Loads the journal text for the currently selected date. */
+        function showJournalEntryForDate(date) {
+            if (!entryTitleDisplay || !journalText) return;
+
+            const docId = getFormattedDateString(date); // "YYYY-MM-DD"
+            entryTitleDisplay.textContent = `Entry for ${date.toLocaleDateString()}`;
+            console.log("Loading journal entry for:", docId);
+
+            const journalData = loadData(storageKeys.journal, {});
+            const entry = journalData[docId];
+
+            if (entry) {
+                journalText.value = entry.text;
+                console.log("Entry found.");
+            } else {
+                journalText.value = "";
+                console.log("No entry for this date.");
+            }
+        }
+
+        /** Called when the "Save Entry" button is clicked. */
+        function onSaveJournalEntry() {
+            if (!journalText) return;
+            const text = journalText.value.trim();
+            if (!text) {
+                showMessage(globalAppMessage, 'Please write something first', 'error');
+                return;
+            }
+
+            const dateString = getFormattedDateString(appState.selectedJournalDate);
+            console.log("Saving journal entry for:", dateString);
+
+            const journalData = loadData(storageKeys.journal, {});
+            journalData[dateString] = { text: text, timestampISO: new Date().toISOString() };
+            saveData(storageKeys.journal, journalData);
+
+            showMessage(globalAppMessage, 'Journal entry saved!', 'success');
+
+            // Refresh the recent entries list
+            const sortedEntries = Object.entries(journalData)
+                .map(([date, entry]) => ({ ...entry, dateString: date }))
+                .sort((a, b) => new Date(b.timestampISO) - new Date(a.timestampISO));
+
+            aiState.recentJournalEntries = sortedEntries.slice(0, 3); // Update AI state
+            displayJournalEntries(sortedEntries.slice(0, 10)); // Refresh the list
+        }
+
+        // === Breathing ===
+
+        function startBreathing() {
+            appState.breathingInterval = true; // Set a flag to keep the cycle going
+            if (startBreathingBtn) startBreathingBtn.style.display = 'none';
+            if (stopBreathingBtn) stopBreathingBtn.style.display = 'inline-flex';
+            breathingCycle(); // Start the first cycle
+        }
+
+        function stopBreathing() {
+            appState.breathingInterval = false; // Stop the cycle
+            if (startBreathingBtn) startBreathingBtn.style.display = 'inline-flex';
+            if (stopBreathingBtn) stopBreathingBtn.style.display = 'none';
+            if (breathingInstruction) breathingInstruction.textContent = 'Press Start to begin';
+            if (breathingCircle) {
+                breathingCircle.classList.remove('breathe-in', 'breathe-out');
+                breathingCircle.textContent = 'Breathe';
+            }
+        }
+
+        /** One cycle of the breathing animation. */
+        function breathingCycle() {
+            // Stop if the flag is false
+            if (!appState.breathingInterval || !breathingInstruction || !breathingCircle) return;
+
+            breathingInstruction.textContent = 'Breathe In...';
+            breathingCircle.textContent = 'In';
+            breathingCircle.classList.add('breathe-in'); // Grow
+
+            setTimeout(() => {
+                if (!appState.breathingInterval) return;
+                breathingInstruction.textContent = 'Hold...';
+                breathingCircle.textContent = 'Hold';
+
+                setTimeout(() => {
+                    if (!appState.breathingInterval) return;
+                    breathingInstruction.textContent = 'Breathe Out...';
+                    breathingCircle.textContent = 'Out';
+                    breathingCircle.classList.remove('breathe-in'); // Shrink
+
+                    // Wait and then repeat the cycle
+                    setTimeout(() => { breathingCycle(); }, 4000);
+                }, 2000); // Hold duration
+            }, 4000); // Breathe in duration
+        }
+
+        // === Music Player ===
+
+        // This is an IIFE (Immediately Invoked Function Expression) to keep the music logic separate.
+        const musicPlayer = (() => {
+            let players = {};
+            let currentTrack = null;
+            let isPlaying = false;
+            let volumeNode;
+            let trackElements = {};
+            const trackOrder = ['rain', 'ocean', 'forest', 'meditation'];
+
+            function init() {
+                profileIconButton = document.getElementById('profileIconButton');
+                console.log("Initializing Music Player...");
+                if (!playlist) { console.warn("Playlist element not found."); return; }
+                playlist.querySelectorAll('.music-track').forEach(track => { trackElements[track.dataset.track] = track; });
+
+
+                try {
+                    // Use Tone.js to create sound generators
+                    volumeNode = new Tone.Volume(-10).toDestination();
+                    if (typeof Tone !== 'undefined' && Tone.Noise && Tone.Oscillator) {
+                        players.rain = new Tone.Noise('white').connect(volumeNode);
+                        players.ocean = new Tone.Noise('brown').connect(volumeNode);
+                        players.forest = new Tone.Noise('pink').connect(volumeNode);
+                        players.meditation = new Tone.Oscillator(200, "sine").connect(volumeNode);
+                        console.log("Tone.js players created.");
+                    } else { console.error("Tone.js components not found."); }
+                } catch (e) { console.error("Error creating Tone.js players:", e); }
+
+                // Add click listeners
+                playlist.querySelectorAll('.music-track').forEach(track => { track.addEventListener('click', () => selectTrack(track.dataset.track)); });
+                if (playPauseBtn) playPauseBtn.addEventListener('click', togglePlayPause);
+                if (prevTrackBtn) prevTrackBtn.addEventListener('click', playPrev);
+                if (nextTrackBtn) nextTrackBtn.addEventListener('click', playNext);
+                if (volumeSlider) {
+                    volumeSlider.addEventListener('input', (e) => setVolume(e.target.value));
+                    setVolume(volumeSlider.value);
+                } else {
+                    setVolume(70);
+                }
+            }
+            // --- Listener for the new Profile Icon Button ---
+            if (profileIconButton) {
+                profileIconButton.addEventListener('click', () => {
+                    console.log("Profile icon clicked, opening modal.");
+
+                    // We'll re-use the logic from your chat function to fill the modal
+                    if (aiState.userProfile && aiProfileNameInput && aiProfileAgeInput && aiProfileGenderInput && aiProfileReligionInput) {
+                        aiProfileNameInput.value = aiState.userProfile.name || '';
+                        aiProfileAgeInput.value = aiState.userProfile.age || '';
+                        aiProfileGenderInput.value = aiState.userProfile.gender || '';
+                        // Religion isn't in aiState, so we get it from storage
+                        const loadedAIProfile = loadData(storageKeys.aiProfile, {});
+                        aiProfileReligionInput.value = loadedAIProfile.religion || '';
+                    }
+
+                    // Show the modal
+                    if (profileModal) profileModal.style.display = 'flex';
+                });
+            }
+
+            function setVolume(value) {
+                if (volumeNode) volumeNode.volume.value = Tone.gainToDb(value / 100);
+            }
+
+            async function play() {
+                if (currentTrack && players[currentTrack]) {
+                    try {
+                        await Tone.start(); // Required by browsers
+                        if (players[currentTrack]?.start) {
+                            players[currentTrack].start();
+                            isPlaying = true;
+                            updateUI();
+                            console.log("Playing:", currentTrack);
+                        }
+                    } catch (e) { console.error("Error starting Tone.js:", e); }
+                }
+            }
+
+            function pause() {
+                if (currentTrack && players[currentTrack]) {
+                    if (players[currentTrack]?.stop) {
+                        players[currentTrack].stop();
+                        console.log("Paused:", currentTrack);
+                    }
+                }
+                isPlaying = false;
+                updateUI();
+            }
+
+            function stop() { if (isPlaying) pause(); }
+
+            function togglePlayPause() {
+                isPlaying ? pause() : (currentTrack ? play() : selectTrack('rain')); // Play rain by default
+            }
+
+            function selectTrack(trackKey) {
+                if (trackKey === currentTrack && isPlaying) {
+                    pause(); // If clicking the playing track, pause it
+                    return;
+                }
+                if (isPlaying) pause(); // Stop previous track
+                currentTrack = trackKey;
+                play();
+            }
+
+            function playNext() {
+                const idx = currentTrack ? trackOrder.indexOf(currentTrack) : -1;
+                selectTrack(trackOrder[(idx + 1) % trackOrder.length]);
+            }
+
+            function playPrev() {
+                const idx = currentTrack ? trackOrder.indexOf(currentTrack) : 0;
+                selectTrack(trackOrder[(idx - 1 + trackOrder.length) % trackOrder.length]);
+            }
+
+            /** Updates the Play/Pause button and highlights the playing track. */
+            function updateUI() {
+                if (playPauseBtn) playPauseBtn.textContent = isPlaying ? '⏸️' : '▶️';
+                trackOrder.forEach(key => {
+                    if (trackElements[key]) {
+                        trackElements[key].classList.toggle('playing', key === currentTrack && isPlaying);
+                    }
+                });
+            }
+
+            return { init, pause, stop }; // Expose only these functions
+        })();
+
+
+        // === AI Chatbot ===
+
+        // This object holds the AI's state, like chat history and profile info.
+        const aiState = {
+            chatHistory: [],
+            userProfile: {},
+            isLoading: false,
+            isProfileComplete: false,
+            latestMoodEntry: null,
+            recentJournalEntries: [],
+            chatMode: 'assistant' // 'assistant' or 'deep'
+        };
+
+        /** Enables or disables the chat input based on profile completion. */
+        function updateAIChatUI() {
+            console.log("Updating AI Chat UI. Profile complete:", aiState.isProfileComplete);
+            const isDisabled = !aiState.isProfileComplete;
+            if (chatInput) {
+                chatInput.disabled = isDisabled;
+                chatInput.placeholder = isDisabled ? "Please complete your profile to chat." : "Share your thoughts...";
+            }
+            if (sendChatBtn) sendChatBtn.disabled = isDisabled;
+        }
+
+        /** Loads chat history from storage and displays it. */
+        function loadAIChatHistory() {
+            console.log("Loading AI chat history...");
+            const loadedHistory = loadData(storageKeys.chatHistory, []);
+            if (chatMessagesArea) chatMessagesArea.innerHTML = ''; // Clear existing
+
+            if (loadedHistory.length === 0 && aiState.isProfileComplete) {
+                // Give a welcome message if history is empty
+                const profileName = aiState.userProfile.name || 'there';
+                const greeting = { role: 'model', parts: [{ text: `Hello ${profileName}! Welcome to your calm space. How are you feeling today?` }] };
+                aiState.chatHistory = [greeting];
+                saveData(storageKeys.chatHistory, aiState.chatHistory);
+            } else if (loadedHistory.length > 0) {
+                aiState.chatHistory = loadedHistory;
+            } else {
+                aiState.chatHistory = []; // History is empty, waiting for profile
+            }
+            renderAIMessages();
+        }
+
+        /** Renders all messages in the aiState.chatHistory array to the screen. */
+        function renderAIMessages() {
+            if (!chatMessagesArea) return;
+            chatMessagesArea.innerHTML = '';
+            aiState.chatHistory.forEach(msg => {
+                if (!msg || !msg.role || !msg.parts || !msg.parts[0]) {
+                    console.warn("Skipping bad message:", msg);
+                    return;
+                }
+                if (msg.role === 'system') {
+                    addSystemMessageToUI(msg.parts[0].text || '[System message]');
+                } else {
+                    const textContent = msg.parts[0].text;
+                    const cleanText = formatAIResponseForDisplay(typeof textContent === 'string' ? textContent : '');
+                    addAIMessageToUI(msg.role, cleanText, msg.role === 'user' ? 'You' : 'L');
+                }
+            });
+            if (aiState.chatHistory.length > 0) { chatMessagesArea.scrollTop = chatMessagesArea.scrollHeight; } // Scroll to bottom
+        }
+
+        /** Adds a gray system message (like "Switched to Deep Mode"). */
+        function addSystemMessageToUI(text) {
+            if (!chatMessagesArea) return;
+            const msgDiv = document.createElement('div'); msgDiv.className = 'message-system';
+            msgDiv.textContent = typeof text === 'string' ? text : '[System message]';
+            chatMessagesArea.appendChild(msgDiv);
+            chatMessagesArea.scrollTop = chatMessagesArea.scrollHeight;
+        }
+
+        /** Adds a user or bot message bubble to the chat. */
+        function addAIMessageToUI(role, text, avatar) {
+            if (!chatMessagesArea) return;
+            const msgDiv = document.createElement('div');
+            msgDiv.className = `message ${role}`; // role is 'user' or 'model' (bot)
+
+            const content = document.createElement('div');
+            content.className = 'message-content';
+            content.innerHTML = typeof text === 'string' ? text.replace(/\n/g, '<br>') : '[Error]'; // Convert newlines to breaks
+
+            const avatarDiv = document.createElement('div');
+            avatarDiv.className = 'message-avatar';
+
+            if (role === 'model') {
+                // This is the AI bot, add the image
+                const avatarImg = document.createElement('img');
+                avatarImg.src = 'Chatbot.jpg'; // <-- This uses your uploaded file name
+                avatarImg.alt = 'AI Avatar';
+                avatarDiv.appendChild(avatarImg);
+            } else {
+                // This is the user, just add the text (e.g., "You")
+                avatarDiv.textContent = avatar;
+            }
+
+            msgDiv.appendChild(avatarDiv);
+            msgDiv.appendChild(content);
+            chatMessagesArea.appendChild(msgDiv);
+            chatMessagesArea.scrollTop = chatMessagesArea.scrollHeight; // Scroll to bottom
+        }
+
+        /** Called when the user presses Send or hits Enter. */
+        async function onSendChatMessage() {
+            // 1. Check if profile is complete. If not, show the modal.
+            if (!aiState.isProfileComplete) {
+                console.log("Profile incomplete, showing modal.");
+                // Pre-fill modal with any info we have
+                if (aiState.userProfile && aiProfileNameInput && aiProfileAgeInput && aiProfileGenderInput && aiProfileReligionInput) {
+                    aiProfileNameInput.value = aiState.userProfile.name || '';
+                    aiProfileAgeInput.value = aiState.userProfile.age || '';
+                    aiProfileGenderInput.value = aiState.userProfile.gender || '';
+                    const loadedAIProfile = loadData(storageKeys.aiProfile, {});
+                    aiProfileReligionInput.value = loadedAIProfile.religion || '';
+                }
+                if (profileModal) profileModal.style.display = 'flex';
+                return;
+            }
+
+            if (!chatInput || !sendChatBtn) return;
+            const userText = chatInput.value.trim();
+            if (aiState.isLoading || !userText) return; // Don't send empty messages or while loading
+
+            // 2. Setup UI for loading
+            console.log("Sending chat message:", userText);
+            aiState.isLoading = true;
+            chatInput.value = '';
+            chatInput.disabled = true;
+            sendChatBtn.disabled = true;
+            if (aiSuggestionsArea) aiSuggestionsArea.innerHTML = ''; // Clear old suggestions
+
+            // 3. Add user's message to UI and history
+            const userMsg = { role: 'user', parts: [{ text: userText }] };
+            addAIMessageToUI('user', sanitizeText(userText), 'You'); // Show user's message
+            aiState.chatHistory.push(userMsg);
+            saveData(storageKeys.chatHistory, aiState.chatHistory);
+
+            // Show typing indicator
+            const typingIndicator = document.createElement('div');
+            typingIndicator.className = 'message bot';
+            typingIndicator.id = 'typingIndicator';
+            typingIndicator.innerHTML = `<div class="message-avatar">L</div><div class="typing-indicator active"><span class="typing-dot"></span><span class="typing-dot"></span><span class="typing-dot"></span></div>`;
+            if (chatMessagesArea) {
+                chatMessagesArea.appendChild(typingIndicator);
+                chatMessagesArea.scrollTop = chatMessagesArea.scrollHeight;
+            }
+
+            // 4. Call the AI
+            try {
+                console.log("Calling Gemini API...");
+                const response = await getAIResponse(aiState.chatHistory);
+                console.log("Gemini API response received.");
+
+                // 5. Process the response
+                if (response && response.parts && response.parts[0] && typeof response.parts[0].text === 'string') {
+                    aiState.chatHistory.push(response); // Add AI response to history
+                    const cleanText = formatAIResponseForDisplay(response.parts[0].text);
+                    addAIMessageToUI('model', cleanText, 'L'); // Show AI response
+                    saveData(storageKeys.chatHistory, aiState.chatHistory); // Save history
+
+                    // Check if the AI response has commands (e.g., [ANIMATION:BREATHING])
+                    checkAIResponseForCommands(response.parts[0].text);
+                } else {
+                    console.error('Invalid response structure from AI:', response);
+                    addAIMessageToUI('model', 'Sorry, I received an invalid response. Please try again.', 'L');
+                }
+
+            } catch (error) {
+                console.error('AI Error:', error);
+                addAIMessageToUI('model', 'Sorry, an error occurred. Please check your connection or API key.', 'L');
+            } finally {
+                // 6. Clean up UI
+                document.getElementById('typingIndicator')?.remove(); // Remove typing indicator
+                aiState.isLoading = false;
+                if (chatInput) chatInput.disabled = !aiState.isProfileComplete; // Re-enable
+                if (sendChatBtn) sendChatBtn.disabled = !aiState.isProfileComplete;
+                if (chatInput && aiState.isProfileComplete) chatInput.focus();
+            }
+        }
+
+        /** Builds the big "system instruction" prompt for the AI. */
+        function getAISystemInstruction(profile, latestMood, recentJournalEntries, chatMode) {
+            let profileText = "User details: Not provided yet.";
+            if (profile && (profile.name || profile.age)) {
+                profileText = "User Information:\n";
+                if (profile.name) profileText += `- Name: ${sanitizeText(profile.name)}\n`;
+                if (profile.age) profileText += `- Age: ${sanitizeText(profile.age)}\n`;
+                if (profile.gender) profileText += `- Gender: ${sanitizeText(profile.gender)}\n`;
+                if (profile.religion) profileText += `- Beliefs: ${sanitizeText(profile.religion)}\n`;
+            }
+
+            let contextText = "\n--- User Context ---\n";
+            if (latestMood) {
+                contextText += `Last mood (${formatTimestampForDisplay(latestMood.timestampISO)}): "${sanitizeText(latestMood.label)}".\n`;
+                if (latestMood.note) contextText += `Note: "${sanitizeText(latestMood.note)}"\n`;
+            } else { contextText += "No moods logged yet.\n"; }
+
+            if (recentJournalEntries && recentJournalEntries.length > 0) {
+                contextText += "Recent journal entries:\n";
+                recentJournalEntries.forEach((entry, i) => {
+                    const entryText = entry?.text ? sanitizeText(entry.text.substring(0, 150)) : "[No text]";
+                    const entryTime = entry?.timestampISO ? formatTimestampForDisplay(entry.timestampISO) : "[No time]";
+                    contextText += `Entry ${i + 1} (${entryTime}): "${entryText}..."\n`;
+                });
+            } else { contextText += "No journal entries yet.\n"; }
+            contextText += "--- End Context ---\n";
+
+            // This is the main prompt for the AI
+            return `You are Lumina, a compassionate AI mental health assistant. Your goal is to be supportive, empathetic, and helpful.
+            
+            ${profileText}
+            ${contextText}
+            
+            RULES:
+            - Be kind, patient, and non-judgmental.
+            - Keep responses concise (2-3 paragraphs max).
+            - Do NOT provide medical diagnoses or replace a professional therapist.
+            - If the user mentions suicide, self-harm, or abuse, provide a gentle message of support and suggest professional help (e.g., "I'm concerned for you. Please consider reaching out to a crisis hotline or a mental health professional.").
+            - Use simple markdown (**bold**, *italics*) for emphasis.
+            `;
+        }
+
+        /** Sends the chat history to the Gemini API. */
+        async function getAIResponse(history) {
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${AI_API_KEY}`;
+
+            // Filter out system messages, only send 'user' and 'model' roles
+            const filteredHistory = history.filter(msg => msg && (msg.role === 'user' || msg.role === 'model') && msg.parts && msg.parts[0] && typeof msg.parts[0].text === 'string');
+
+            const payload = {
+                systemInstruction: {
+                    parts: [{
+                        text: getAISystemInstruction(aiState.userProfile, aiState.latestMoodEntry, aiState.recentJournalEntries, aiState.chatMode)
+                    }]
+                },
+                contents: filteredHistory,
+                safetySettings: [ // Safety settings
+                    { category: "HARM_CATEGORY_HARASSMENT", threshold: "BLOCK_MEDIUM_AND_ABOVE" },
+                    { category: "HARM_CATEGORY_HATE_SPEECH", threshold: "BLOCK_MEDIUM_AND_ABOVE" },
+                    { category: "HARM_CATEGORY_SEXUALLY_EXPLICIT", threshold: "BLOCK_MEDIUM_AND_ABOVE" },
+                    { category: "HARM_CATEGORY_DANGEROUS_CONTENT", threshold: "BLOCK_MEDIUM_AND_ABOVE" }
+                ]
+            };
+
+            try {
+                const response = await fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                if (!response.ok) {
+                    const errorBody = await response.text();
+                    throw new Error(`API error: ${response.status} - ${errorBody}`);
+                }
+                const result = await response.json();
+
+                // Check for a valid response
+                if (result.candidates && result.candidates.length > 0 && result.candidates[0].content?.parts?.[0]?.text) {
+                    return result.candidates[0].content; // This is the { role: 'model', parts: [...] } object
+                } else if (result.candidates?.[0]?.finishReason === 'SAFETY') {
+                    // Blocked by safety
+                    console.warn("AI response blocked due to safety settings.");
+                    return { role: 'model', parts: [{ text: "I'm sorry, I cannot provide a response to that topic." }] };
+                } else {
+                    console.error("Unexpected API response structure:", result);
+                    throw new Error('Invalid or empty response structure from AI');
+                }
+            } catch (error) {
+                console.error("Fetch or API call failed:", error);
+                throw error; // Let the calling function (onSendChatMessage) handle this
+            }
+        }
+
+        /** Cleans up AI response text (e.g., removes commands) and formats markdown. */
+        function formatAIResponseForDisplay(text) {
+            if (typeof text !== 'string') return "";
+
+            // Remove command tags like [ANIMATION:...]
+            let cleanText = text
+                .replace(/\[ANIMATION:\w+\]/g, '')
+                .replace(/\[EXERCISE:Sequential\][\s\S]*?\[END_EXERCISE\]/g, '')
+                .replace(/\[SUGGESTIONS\][\s\S]*?\[END_SUGGESTIONS\]/g, '')
+                .trim();
+
+            // Basic markdown to HTML
+            cleanText = cleanText
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>') // Bold
+                .replace(/\*(.*?)\*/g, '<em>$1</em>');       // Italics
+
+            // Handle simple lists
+            cleanText = cleanText.replace(/^[*\-]\s+(.*)/gm, '<li>$1</li>');
+            cleanText = cleanText.replace(/(<li>.*<\/li>\s*)+/g, '<ul>$&</ul>');
+
+            return cleanText;
+        }
+
+        /** Checks the raw AI text for commands like [ANIMATION:...] or [SUGGESTIONS]. */
+        function checkAIResponseForCommands(text) {
+            if (typeof text !== 'string' || !aiSuggestionsArea) return;
+            aiSuggestionsArea.innerHTML = '';
+
+            // Suggestions (e.g., [SUGGESTIONS] "Tell me more" | "Change topic" [END_SUGGESTIONS])
+            if (aiState.chatMode === 'assistant') {
+                const suggestionsMatch = text.match(/\[SUGGESTIONS\]([\s\S]*?)\[END_SUGGESTIONS\]/);
+                if (suggestionsMatch?.[1]) {
+                    // ... (Code to create suggestion chips) ...
+                }
+            }
+
+            // Breathing Animation (e.g., [ANIMATION:BREATHING])
+            if (aiState.chatMode === 'assistant' && text.includes('[ANIMATION:BREATHING]')) {
+                showAIExercise('Box Breathing', '<div class="breathing-animation"></div>...');
+                return;
+            }
+
+            // Sequential Exercise (e.g., [EXERCISE:Sequential] ... [END_EXERCISE])
+            if (aiState.chatMode === 'assistant') {
+                const exerciseMatch = text.match(/\[EXERCISE:Sequential\]([\s\S]*?)\[END_EXERCISE\]/);
+                if (exerciseMatch?.[1]) {
+                    // ... (Code to show sequential exercise) ...
+                }
+            }
+        }
+
+        /** Shows the AI exercise modal. */
+        function showAIExercise(title, content) {
+            /* ... (This function is simple, no name change needed) ... */
+            if (aiExerciseTitle) aiExerciseTitle.textContent = title;
+            if (aiExerciseContent) aiExerciseContent.innerHTML = content;
+            if (exerciseModal) exerciseModal.style.display = 'flex';
+        }
+
+        // === Main App Init ===
+
+        /** This function runs once the page is fully loaded. */
+        function init() {
+            console.log("Initializing App...");
+
+            // --- 1. Find all the important HTML elements ---
+            // We find them all here so we don't have to search for them every time.
+            landingPage = document.getElementById('landingPage');
+            landingSignInBtn = document.getElementById('landingSignInBtn');
+            landingSignUpBtn = document.getElementById('landingSignUpBtn');
+            loginScreen = document.getElementById('loginScreen');
+            mainApp = document.getElementById('mainApp');
+            loginForm = document.getElementById('loginForm');
+            signupForm = document.getElementById('signupForm');
+            logoutBtn = document.getElementById('logoutBtn');
+            loginErrorBox = document.getElementById('loginErrorBox');
+            loginSuccessBox = document.getElementById('loginSuccessBox');
+            globalAppMessage = document.getElementById('globalAppMessage');
+            showSignupLink = document.getElementById('showSignupLink');
+            showLoginLink = document.getElementById('showLoginLink');
+            signupNameInput = document.getElementById('signupName');
+            signupAgeInput = document.getElementById('signupAge');
+            signupGenderInput = document.getElementById('signupGender');
+            signupEmailInput = document.getElementById('signupEmail');
+            signupPasswordInput = document.getElementById('signupPassword');
+            signupPasswordConfirmInput = document.getElementById('signupPasswordConfirm');
+            sidebarMenuButtons = document.querySelectorAll('.sidebar .menu-button[data-page]');
+            appPages = document.querySelectorAll('.page-content .page');
+            welcomeNameDisplay = document.getElementById('welcomeNameDisplay');
+            breathingCircle = document.getElementById('breathingCircle');
+            breathingInstruction = document.getElementById('breathingInstruction');
+            startBreathingBtn = document.getElementById('startBreathingBtn');
+            stopBreathingBtn = document.getElementById('stopBreathingBtn');
+            moodSelectionArea = document.getElementById('moodSelectionArea');
+            saveMoodBtn = document.getElementById('saveMoodBtn');
+            recentMoodsList = document.getElementById('recentMoodsList');
+            moodNote = document.getElementById('moodNote');
+            journalForm = document.getElementById('journalForm');
+            journalText = document.getElementById('journalText');
+            recentEntriesList = document.getElementById('recentEntriesList');
+            calendarBox = document.getElementById('calendarBox');
+            entryTitleDisplay = document.getElementById('entryTitleDisplay');
+            journalSubmitBtn = document.getElementById('journalSubmitBtn');
+            playlist = document.getElementById('playlist');
+            playPauseBtn = document.getElementById('playPause');
+            prevTrackBtn = document.getElementById('prevTrack');
+            nextTrackBtn = document.getElementById('nextTrack');
+            volumeSlider = document.getElementById('volumeSlider');
+            sendChatBtn = document.getElementById('sendChatBtn');
+            chatInput = document.getElementById('chatInput');
+            chatMessagesArea = document.getElementById('chatMessagesArea');
+            aiSuggestionsArea = document.getElementById('aiSuggestionsArea');
+            toggleAiModeBtn = document.getElementById('toggleAiModeBtn');
+            profileModal = document.getElementById('profileModal');
+            aiProfileForm = document.getElementById('aiProfileForm');
+            aiProfileNameInput = document.getElementById('aiProfileName');
+            aiProfileAgeInput = document.getElementById('aiProfileAge');
+            aiProfileGenderInput = document.getElementById('aiProfileGender');
+            aiProfileReligionInput = document.getElementById('aiProfileReligion');
+            closeProfileModalBtn = document.getElementById('closeProfileModalBtn');
+            exerciseModal = document.getElementById('exerciseModal');
+            aiExerciseTitle = document.getElementById('aiExerciseTitle');
+            aiExerciseContent = document.getElementById('aiExerciseContent');
+            aiExerciseClose = document.getElementById('aiExerciseClose');
+
+            console.log("All elements found.");
+
+            // --- 2. Attach all the 'click' and 'submit' event listeners ---
+            console.log("Attaching event listeners...");
+
+            // Landing Page Buttons
+            if (landingSignInBtn) landingSignInBtn.addEventListener('click', () => showAuthScreen(false));
+            if (landingSignUpBtn) landingSignUpBtn.addEventListener('click', () => showAuthScreen(true));
+
+            // Auth Screen Logic
+            if (showSignupLink) showSignupLink.addEventListener('click', (e) => { e.preventDefault(); if (loginForm && signupForm) { loginForm.classList.add('hidden'); signupForm.classList.remove('hidden'); } });
+            if (showLoginLink) showLoginLink.addEventListener('click', (e) => { e.preventDefault(); if (loginForm && signupForm) { signupForm.classList.add('hidden'); loginForm.classList.remove('hidden'); } });
+            if (loginForm) loginForm.addEventListener('submit', (e) => { e.preventDefault(); onLoginSubmit(loginEmail.value, loginPassword.value); });
+            if (signupForm) signupForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (!signupPasswordInput || !signupPasswordConfirmInput) { console.error("Password fields missing"); return; }
+                if (signupPasswordInput.value !== signupPasswordConfirmInput.value) { showMessage(loginErrorBox, 'Passwords do not match', 'error'); return; }
+                onSignupSubmit(signupNameInput?.value?.trim() || '', signupAgeInput?.value?.trim() || '', signupGenderInput?.value || '', signupEmailInput?.value?.trim() || '', signupPasswordInput.value);
+            });
+            if (logoutBtn) logoutBtn.addEventListener('click', (e) => { e.preventDefault(); onLogoutClick(); });
+
+            // App Navigation
+            sidebarMenuButtons.forEach(item => item.addEventListener('click', (e) => { e.preventDefault(); navigateToPage(item.dataset.page); }));
+
+            // App Feature Listeners
+            if (startBreathingBtn) startBreathingBtn.addEventListener('click', startBreathing);
+            if (stopBreathingBtn) stopBreathingBtn.addEventListener('click', stopBreathing);
+            if (moodSelectionArea) {
+                moodSelectionArea.querySelectorAll('.mood-option').forEach(option => {
+                    option.addEventListener('click', () => {
+                        if (moodSelectionArea) moodSelectionArea.querySelectorAll('.mood-option').forEach(o => o.classList.remove('selected'));
+                        option.classList.add('selected');
+                        try { appState.selectedMood = JSON.parse(option.dataset.mood); }
+                        catch (e) { console.error("Invalid mood data:", e); }
+                    });
+                });
+            }
+            if (saveMoodBtn) saveMoodBtn.addEventListener('click', onSaveMood);
+            if (journalForm) journalForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (journalSubmitBtn) journalSubmitBtn.disabled = true;
+                onSaveJournalEntry();
+                if (journalSubmitBtn) journalSubmitBtn.disabled = false;
+            });
+
+            // Initialize Music Player
+            if (typeof musicPlayer !== 'undefined' && musicPlayer.init) {
+                musicPlayer.init();
+            } else {
+                console.error("Music player failed to initialize.");
+            }
+
+            // Chat Listeners
+            if (sendChatBtn) sendChatBtn.addEventListener('click', onSendChatMessage);
+            if (chatInput) chatInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') { e.preventDefault(); onSendChatMessage(); } });
+            if (toggleAiModeBtn) {
+                toggleAiModeBtn.addEventListener('click', () => {
+                    let systemMessageText = "";
+                    if (aiState.chatMode === 'assistant') {
+                        aiState.chatMode = 'deep';
+                        toggleAiModeBtn.textContent = '💬 Assistant'; toggleAiModeBtn.title = 'Switch to Assistant Mode';
+                        systemMessageText = "Switched to Deep Talking mode.";
+                    } else {
+                        aiState.chatMode = 'assistant';
+                        toggleAiModeBtn.textContent = '🧠 Deep'; toggleAiModeBtn.title = 'Switch to Deep Talking Mode';
+                        systemMessageText = "Switched to Assistant mode.";
+                    }
+                    addSystemMessageToUI(systemMessageText);
+                });
+            }
+
+            // Modal (Popup) Listeners
+            if (aiProfileForm) {
+                aiProfileForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = aiProfileNameInput?.value?.trim() || '';
+                    const age = aiProfileAgeInput?.value?.trim() || '';
+                    const gender = aiProfileGenderInput?.value || '';
+                    const religion = aiProfileReligionInput?.value?.trim() || '';
+                    const profile = { name, age, gender, religion };
+
+                    if (!profile.name || !profile.age) {
+                        showMessage(globalAppMessage, "Please fill in Name and Age", 'error');
+                        return;
+                    }
+
+                    aiState.userProfile = profile;
+                    aiState.isProfileComplete = true;
+                    saveData(storageKeys.aiProfile, profile);
+
+                    if (profileModal) profileModal.style.display = 'none';
+                    updateAIChatUI(); // Re-enable chat
+                    if (welcomeNameDisplay) welcomeNameDisplay.textContent = profile.name || 'User';
+                    showMessage(globalAppMessage, "Profile saved!", 'success');
+
+                    // If this was the first time, load the chat history to get the greeting
+                    if (aiState.chatHistory.length <= 1) {
+                        loadAIChatHistory();
+                    }
+                });
+            }
+            if (closeProfileModalBtn) { closeProfileModalBtn.addEventListener('click', () => { if (profileModal) profileModal.style.display = 'none'; }); }
+            if (aiExerciseClose) { aiExerciseClose.addEventListener('click', () => { if (exerciseModal) exerciseModal.style.display = 'none'; if (aiExerciseContent) aiExerciseContent.innerHTML = ''; }); }
+
+            // --- 3. Start the app ---
+            checkIfUserIsLoggedIn(); // This is the first function that runs
+        }
+
+        // Add the main init function to run when the page is ready
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+
+</html>
